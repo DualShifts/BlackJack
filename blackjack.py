@@ -190,4 +190,3 @@ class Game():
 g = Game()
 g.play()
 
-#game isn't fully finished. instructor didn't accomodate for hitting or standing more than once. need to add that into the play() method
